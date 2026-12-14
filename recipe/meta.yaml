@@ -3,7 +3,7 @@
 
 package:
   name: r-fontawesome
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1b1909d0fad5ec4c658f5c628a195b9bd93d544afa957e68e897224cfb81fb4f
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
